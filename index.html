@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wejdan’s Mini Day</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Soft floating background decor -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Music (will start on first user interaction) -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/music.m4a" type="audio/mp4" />
+  </audio>
+
+  <main class="wrap">
+    <!-- Intro card -->
+    <section class="intro-card">
+      <div class="intro-badge">💗 Wejdan’s Mini Day</div>
+      <h1>A tiny day filled with cuteness</h1>
+      <p>
+        Just a mini day made for you — soft, sweet, and full of small affectionate love.
+        Tap a surprise below and let’s make today feel extra special ✨
+      </p>
+
+      <div class="hint">
+        <span class="hint-dot"></span>
+        <span>You deserve more!🎶</span>
+      </div>
+    </section>
+
+    <!-- Surprise tiles -->
+    <section class="tiles" aria-label="Surprises">
+      <button class="tile" data-surprise="movie" type="button">
+        <div class="tile-emoji">🎬</div>
+        <div class="tile-title">Cute Movie</div>
+        <div class="tile-sub">Two cozy options</div>
+      </button>
+
+      <button class="tile" data-surprise="delivered" type="button">
+        <div class="tile-emoji">🎁</div>
+        <div class="tile-title">Cute Surprise</div>
+        <div class="tile-sub">Arriving today</div>
+      </button>
+
+      <button class="tile" data-surprise="dress" type="button">
+        <div class="tile-emoji">👗</div>
+        <div class="tile-title">Cute Surprise</div>
+        <div class="tile-sub">For my love</div>
+      </button>
+
+
+      <!-- NEW: Surprise for the eyes -->
+      <button class="tile" data-surprise="eyes" type="button">
+        <div class="tile-emoji">👁️✨</div>
+        <div class="tile-title">Surprise for the eyes!</div>
+        <div class="tile-sub">لآنك عيوني</div>
+      </button>
+
+      <!-- NEW: Coffee & Dessert -->
+      <button class="tile" data-surprise="coffee" type="button">
+        <div class="tile-emoji">☕🍰</div>
+        <div class="tile-title">Coffee & Dessert</div>
+        <div class="tile-sub">A small dessert for my sweet baby girl</div>
+      </button>
+
+   
+
+      <!-- Different style tile (playful) -->
+      <button class="tile tile-spicy" data-surprise="spicy" type="button">
+        <div class="tile-emoji">🔥</div>
+        <div class="tile-title">A gift for Abdullah</div>
+        <div class="tile-sub">Only if Abdullah deserves it</div>
+      </button>
+    </section>
+  </main>
+
+  <!-- Reveal overlay "page" -->
+  <div class="overlay" id="overlay" hidden>
+    <div class="overlay-card" role="dialog" aria-modal="true" aria-labelledby="revealTitle">
+      <button class="close-btn" id="closeReveal" type="button" aria-label="Close">✕</button>
+
+      <div class="reveal-head">
+        <div class="reveal-emoji" id="revealEmoji">💗</div>
+        <div>
+          <div class="reveal-kicker" id="revealKicker">Surprise</div>
+          <h2 class="reveal-title" id="revealTitle">Title</h2>
+        </div>
+      </div>
+
+      <div class="reveal-body" id="revealBody">
+        <!-- filled by app.js -->
+      </div>
+
+      <div class="reveal-actions">
+        <button class="btn" id="backBtn" type="button">Back to surprises</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
